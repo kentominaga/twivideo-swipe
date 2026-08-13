@@ -15,7 +15,7 @@ for (const file of javascriptFiles) {
 for (const period of PERIODS) {
   const feed = JSON.parse(await readFile(period.output, "utf8"));
   if (!validateFeed(feed)) throw new Error(`Invalid feed: ${period.output}`);
-  if (feed.items.length < 10) throw new Error(`Feed is unexpectedly short: ${period.output}`);
+  if (feed.items.length < 50) throw new Error(`Feed is unexpectedly short: ${period.output}`);
   console.log(`Feed OK: ${period.output} (${feed.items.length} items)`);
 }
 
