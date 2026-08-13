@@ -95,6 +95,7 @@ button {
 
 .period-tab:focus-visible,
 .mute-button:focus-visible,
+.seek-bar:focus-visible,
 .post-link:focus-visible,
 .play-button:focus-visible,
 #retry-button:focus-visible {
@@ -219,7 +220,7 @@ button {
   position: absolute;
   z-index: 2;
   right: 76px;
-  bottom: calc(var(--safe-bottom) + 22px);
+  bottom: calc(var(--safe-bottom) + 50px);
   left: max(16px, var(--safe-left));
   text-shadow: 0 1px 4px rgb(0 0 0 / 80%);
 }
@@ -258,7 +259,7 @@ button {
   position: absolute;
   z-index: 3;
   right: max(14px, var(--safe-right));
-  bottom: calc(var(--safe-bottom) + 20px);
+  bottom: calc(var(--safe-bottom) + 44px);
   display: grid;
   justify-items: center;
   gap: 4px;
@@ -268,6 +269,86 @@ button {
   background: transparent;
   text-shadow: 0 1px 4px #000;
   cursor: pointer;
+}
+
+.seek-control {
+  position: absolute;
+  z-index: 4;
+  right: max(12px, var(--safe-right));
+  bottom: calc(var(--safe-bottom) + 8px);
+  left: max(12px, var(--safe-left));
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr) 34px;
+  align-items: center;
+  gap: 7px;
+  font-variant-numeric: tabular-nums;
+  pointer-events: auto;
+}
+
+.current-time,
+.duration {
+  color: rgb(255 255 255 / 78%);
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1;
+  text-align: center;
+  text-shadow: 0 1px 3px #000;
+}
+
+.seek-bar {
+  width: 100%;
+  height: 24px;
+  margin: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  touch-action: pan-x;
+  --progress: 0%;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.seek-bar::-webkit-slider-runnable-track {
+  height: 3px;
+  border-radius: 999px;
+  background: linear-gradient(to right, #fff 0 var(--progress), rgb(255 255 255 / 32%) var(--progress) 100%);
+}
+
+.seek-bar::-webkit-slider-thumb {
+  width: 12px;
+  height: 12px;
+  margin-top: -4.5px;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 60%);
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.seek-bar::-moz-range-track {
+  height: 3px;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 32%);
+}
+
+.seek-bar::-moz-range-progress {
+  height: 3px;
+  border-radius: 999px;
+  background: #fff;
+}
+
+.seek-bar::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 60%);
+}
+
+.seek-control.is-disabled {
+  opacity: 0.42;
 }
 
 .mute-icon {

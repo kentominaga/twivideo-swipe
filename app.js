@@ -94,6 +94,7 @@ function renderFeed(items) {
     const author = card.querySelector(".author");
     const postText = card.querySelector(".post-text");
     const playButton = card.querySelector(".play-button");
+    const seekBar = card.querySelector(".seek-bar");
 
     card.dataset.index = String(index);
     card.dataset.videoUrl = item.videoUrl;
@@ -121,6 +122,7 @@ function renderFeed(items) {
       toggleMute();
     });
     playButton.addEventListener("click", () => playActiveVideo(true));
+    setupSeekControl(card, video, seekBar);
     video.addEventListener("loadstart", () => card.classList.add("is-loading"));
     video.addEventListener("canplay", () => card.classList.remove("is-loading"));
     video.addEventListener("playing", () => {
@@ -141,6 +143,67 @@ function renderFeed(items) {
   updateMuteControls();
   observeCards();
   activateCard(0);
+}
+
+function setupSeekControl(card, video, seekBar) {
+  const control = card.querySelector(".seek-control");
+  const currentTime = card.querySelector(".current-time");
+  const duration = card.querySelector(".duration");
+  let seeking = false;
+
+  const update = () => {
+    const total = Number.isFinite(video.duration) ? video.duration : 0;
+    const current = Number.isFinite(video.currentTime) ? video.currentTime : 0;
+    const progress = total > 0 ? Math.min(1000, Math.round((current / total) * 1000)) : 0;
+    if (!seeking) seekBar.value = String(progress);
+    seekBar.style.setProperty("--progress", `${progress / 10}%`);
+    currentTime.textContent = formatTime(current);
+    duration.textContent = formatTime(total);
+    seekBar.disabled = total <= 0;
+    control.classList.toggle("is-disabled", total <= 0);
+    seekBar.setAttribute("aria-valuetext", `${formatTime(current)} / ${formatTime(total)}`);
+  };
+
+  const preview = () => {
+    const total = Number.isFinite(video.duration) ? video.duration : 0;
+    const nextTime = total * (Number(seekBar.value) / 1000);
+    seekBar.style.setProperty("--progress", `${Number(seekBar.value) / 10}%`);
+    currentTime.textContent = formatTime(nextTime);
+    seekBar.setAttribute("aria-valuetext", `${formatTime(nextTime)} / ${formatTime(total)}`);
+  };
+
+  const commit = () => {
+    const total = Number.isFinite(video.duration) ? video.duration : 0;
+    if (total > 0) video.currentTime = total * (Number(seekBar.value) / 1000);
+    seeking = false;
+    update();
+  };
+
+  seekBar.addEventListener("pointerdown", (event) => {
+    event.stopPropagation();
+    seeking = true;
+  });
+  seekBar.addEventListener("input", preview);
+  seekBar.addEventListener("change", commit);
+  seekBar.addEventListener("pointerup", commit);
+  seekBar.addEventListener("pointercancel", () => {
+    seeking = false;
+    update();
+  });
+  seekBar.addEventListener("click", (event) => event.stopPropagation());
+  video.addEventListener("loadedmetadata", update);
+  video.addEventListener("durationchange", update);
+  video.addEventListener("timeupdate", update);
+  video.addEventListener("emptied", update);
+  update();
+}
+
+function formatTime(seconds) {
+  if (!Number.isFinite(seconds) || seconds < 0) return "0:00";
+  const wholeSeconds = Math.floor(seconds);
+  const minutes = Math.floor(wholeSeconds / 60);
+  const remainingSeconds = String(wholeSeconds % 60).padStart(2, "0");
+  return `${minutes}:${remainingSeconds}`;
 }
 
 function observeCards() {
