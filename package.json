@@ -1,0 +1,14 @@
+{
+  "name": "twivideo-swipe",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "test": "node --test",
+    "update-feed": "node scripts/update-feed.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

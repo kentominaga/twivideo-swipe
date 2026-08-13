@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="referrer" content="no-referrer">
+    <meta name="theme-color" content="#000000">
+    <meta name="color-scheme" content="dark">
+    <meta name="description" content="X動画ランキングを縦スワイプで連続視聴">
+    <title>TwiVideo Swipe</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app" aria-label="ランキング動画">
+      <header class="topbar">
+        <nav class="period-tabs" role="tablist" aria-label="ランキング期間">
+          <button class="period-tab" type="button" role="tab" data-period="today">今日</button>
+          <button class="period-tab" type="button" role="tab" data-period="3days">3日間</button>
+          <button class="period-tab" type="button" role="tab" data-period="week">週間</button>
+        </nav>
+      </header>
+
+      <div id="feed" class="feed" tabindex="0" aria-label="動画フィード"></div>
+
+      <section id="empty-state" class="empty-state" hidden>
+        <p id="empty-message">動画を読み込めませんでした</p>
+        <button id="retry-button" type="button">再読み込み</button>
+      </section>
+
+      <div id="status" class="sr-only" role="status" aria-live="polite"></div>
+    </main>
+
+    <template id="video-card-template">
+      <article class="video-card">
+        <video class="rank-video" playsinline webkit-playsinline muted disablepictureinpicture></video>
+        <div class="video-shade" aria-hidden="true"></div>
+        <div class="loading-indicator" aria-hidden="true"></div>
+        <p class="video-error" hidden>この動画は再生できません</p>
+        <button class="play-button" type="button" hidden>再生</button>
+
+        <div class="rank-badge"></div>
+
+        <div class="video-meta">
+          <p class="author" hidden></p>
+          <p class="post-text" hidden></p>
+          <a class="post-link" target="_blank" rel="noopener noreferrer">Xで見る <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <button class="mute-button" type="button" aria-label="音声をオンにする">
+          <span class="mute-icon" aria-hidden="true">🔇</span>
+          <span class="mute-label">ミュート</span>
+        </button>
+      </article>
+    </template>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

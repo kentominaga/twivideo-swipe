@@ -1,0 +1,279 @@
+{
+  "version": 1,
+  "period": "today",
+  "label": "今日",
+  "sourceUrl": "https://twivideo.net/?ranking",
+  "updatedAt": "2026-08-13T00:00:00+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "id": "3920010",
+      "videoUrl": "https://twivideo.net/api/video.php?id=3920010",
+      "postUrl": "https://twivideo.net/api/link.php?id=3920010",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2085754010322051072/img/CkBrgOqQ9KSX7KsN.jpg",
+      "author": "",
+      "text": ""
+    },
+    {
+      "rank": 2,
+      "id": "3935788",
+      "videoUrl": "https://twivideo.net/api/video.php?id=3935788",
+      "postUrl": "https://twivideo.net/api/link.php?id=3935788",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/1782331421992095744/img/6df49NEUkgR7NH_r.jpg",
+      "author": "",
+      "text": ""
+    },
+    {
+      "rank": 3,
+      "id": "3929621",
+      "videoUrl": "https://twivideo.net/api/video.php?id=3929621",
+      "postUrl": "https://twivideo.net/api/link.php?id=3929621",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2083472504614703104/img/-XkZ3fOvvZklUsRC.jpg",
+      "author": "",
+      "text": ""
+    },
+    {
+      "rank": 4,
+      "id": "3927264",
+      "videoUrl": "https://twivideo.net/api/video.php?id=3927264",
+      "postUrl": "https://twivideo.net/api/link.php?id=3927264",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2085133433450418176/img/n42ApBO3VrLGid4O.jpg",
+      "author": "",
+      "text": ""
+    },
+    {
+      "rank": 5,
+      "id": "3905516",
+      "videoUrl": "https://twivideo.net/api/video.php?id=3905516",
+      "postUrl": "https://twivideo.net/api/link.php?id=3905516",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2084302821596286976/img/824KRN39bJccFr7K.jpg",
+      "author": "",
+      "text": ""
+    },
+    {
+      "rank": 6,
+      "id": "3897060",
+      "videoUrl": "https://twivideo.net/api/video.php?id=3897060",
+      "postUrl": "https://twivideo.net/api/link.php?id=3897060",
+      "posterUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2047602716047020032/pu/img/wJhVGpUjGVBL6EcJ.jpg",
+      "author": "",
+      "text": ""
+    },
+    {
+      "rank": 7,
+      "id": "3925151",
+      "videoUrl": "https://twivideo.net/api/video.php?id=3925151",
+      "postUrl": "https://twivideo.net/api/link.php?id=3925151",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2085403766212415488/img/65wEcHoDmCTU9CTn.jpg",
+      "author": "",
+      "text": ""
+    },
+    {
+      "rank": 8,
+      "id": "3920578",
+      "videoUrl": "https://twivideo.net/api/video.php?id=3920578",
+      "postUrl": "https://twivideo.net/api/link.php?id=3920578",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2085469306217766912/img/gM0Vce9aEn1YSfV4.jpg",
+      "author": "",
+      "text": ""
+    },
+    {
+      "rank": 9,
+      "id": "3927395",
+      "videoUrl": "https://twivideo.net/api/video.php?id=3927395",
+      "postUrl": "https://twivideo.net/api/link.php?id=3927395",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/1726209873527087104/img/PGWYULQ7VXrTQarF.jpg",
+      "author": "",
+      "text": ""
+    },
+    {
+      "rank": 10,
+      "id": "3913708",
+      "videoUrl": "https://twivideo.net/api/video.php?id=3913708",
+      "postUrl": "https://twivideo.net/api/link.php?id=3913708",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2084581585526083584/img/YtvP4IYLqQxtTyuz.jpg",
+      "author": "",
+      "text": ""
+    },
+    {
+      "rank": 11,
+      "id": "3924619",
+      "videoUrl": "https://twivideo.net/api/video.php?id=3924619",
+      "postUrl": "https://twivideo.net/api/link.php?id=3924619",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2079493361971671040/img/-Ih4egDx_rOQuH2Q.jpg",
+      "author": "",
+      "text": ""
+    },
+    {
+      "rank": 12,
+      "id": "3908511",
+      "videoUrl": "https://twivideo.net/api/video.php?id=3908511",
+      "postUrl": "https://twivideo.net/api/link.php?id=3908511",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2084868163095670784/img/_aZ_dOfn-sVHYVuK.jpg",
+      "author": "",
+      "text": ""
+    },
+    {
+      "rank": 13,
+      "id": "3900096",
+      "videoUrl": "https://twivideo.net/api/video.php?id=3900096",
+      "postUrl": "https://twivideo.net/api/link.php?id=3900096",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2080389934582554626/img/JP-GcdmoEKDI5dh3.jpg",
+      "author": "",
+      "text": ""
+    },
+    {
+      "rank": 14,
+      "id": "3866375",
+      "videoUrl": "https://twivideo.net/api/video.php?id=3866375",
+      "postUrl": "https://twivideo.net/api/link.php?id=3866375",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2081354933367083008/img/HxM1zRicmZW5awd6.jpg",
+      "author": "",
+      "text": ""
+    },
+    {
+      "rank": 15,
+      "id": "3932860",
+      "videoUrl": "https://twivideo.net/api/video.php?id=3932860",
+      "postUrl": "https://twivideo.net/api/link.php?id=3932860",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2086751725432770560/img/zCNvyvTvTMARvzS-.jpg",
+      "author": "",
+      "text": ""
+    },
+    {
+      "rank": 16,
+      "id": "3912027",
+      "videoUrl": "https://twivideo.net/api/video.php?id=3912027",
+      "postUrl": "https://twivideo.net/api/link.php?id=3912027",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2027569360022511616/img/b1iGXgz2OKWyx9fz.jpg",
+      "author": "",
+      "text": ""
+    },
+    {
+      "rank": 17,
+      "id": "3914292",
+      "videoUrl": "https://twivideo.net/api/video.php?id=3914292",
+      "postUrl": "https://twivideo.net/api/link.php?id=3914292",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2084648489364131840/img/CCbzDqMEAdFQewQ2.jpg",
+      "author": "",
+      "text": ""
+    },
+    {
+      "rank": 18,
+      "id": "3902157",
+      "videoUrl": "https://twivideo.net/api/video.php?id=3902157",
+      "postUrl": "https://twivideo.net/api/link.php?id=3902157",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2084261476983029760/img/J0oVqTkYiNM4ns8b.jpg",
+      "author": "",
+      "text": ""
+    },
+    {
+      "rank": 19,
+      "id": "3918616",
+      "videoUrl": "https://twivideo.net/api/video.php?id=3918616",
+      "postUrl": "https://twivideo.net/api/link.php?id=3918616",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2085689130651193344/img/qucb6yg-A9hHHI-P.jpg",
+      "author": "",
+      "text": ""
+    },
+    {
+      "rank": 20,
+      "id": "3928475",
+      "videoUrl": "https://twivideo.net/api/video.php?id=3928475",
+      "postUrl": "https://twivideo.net/api/link.php?id=3928475",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2085540045117943808/img/RmY5r3ElHkLVsZsr.jpg",
+      "author": "",
+      "text": ""
+    },
+    {
+      "rank": 21,
+      "id": "3926499",
+      "videoUrl": "https://twivideo.net/api/video.php?id=3926499",
+      "postUrl": "https://twivideo.net/api/link.php?id=3926499",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2086395345970540544/img/serFtGU_Ujzccuht.jpg",
+      "author": "",
+      "text": ""
+    },
+    {
+      "rank": 22,
+      "id": "3921330",
+      "videoUrl": "https://twivideo.net/api/video.php?id=3921330",
+      "postUrl": "https://twivideo.net/api/link.php?id=3921330",
+      "posterUrl": "https://pbs.twimg.com/ext_tw_video_thumb/899601942220898304/pu/img/OHKFenxe2GhCYoTC.jpg",
+      "author": "",
+      "text": ""
+    },
+    {
+      "rank": 23,
+      "id": "3923457",
+      "videoUrl": "https://twivideo.net/api/video.php?id=3923457",
+      "postUrl": "https://twivideo.net/api/link.php?id=3923457",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2086190559363010560/img/VgXgkEN9_T4UjK1t.jpg",
+      "author": "",
+      "text": ""
+    },
+    {
+      "rank": 24,
+      "id": "3918692",
+      "videoUrl": "https://twivideo.net/api/video.php?id=3918692",
+      "postUrl": "https://twivideo.net/api/link.php?id=3918692",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2085748221763276800/img/wDMNL-tsLXREN0Gj.jpg",
+      "author": "",
+      "text": ""
+    },
+    {
+      "rank": 25,
+      "id": "3930133",
+      "videoUrl": "https://twivideo.net/api/video.php?id=3930133",
+      "postUrl": "https://twivideo.net/api/link.php?id=3930133",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2086623728218288128/img/huXJB4uxQrSDIwt-.jpg",
+      "author": "",
+      "text": ""
+    },
+    {
+      "rank": 26,
+      "id": "3917264",
+      "videoUrl": "https://twivideo.net/api/video.php?id=3917264",
+      "postUrl": "https://twivideo.net/api/link.php?id=3917264",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2084152846577201152/img/hDWCbbkcuqKnX2g5.jpg",
+      "author": "",
+      "text": ""
+    },
+    {
+      "rank": 27,
+      "id": "3917484",
+      "videoUrl": "https://twivideo.net/api/video.php?id=3917484",
+      "postUrl": "https://twivideo.net/api/link.php?id=3917484",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2085217508114735104/img/SO1wxRz96XdHREtQ.jpg",
+      "author": "",
+      "text": ""
+    },
+    {
+      "rank": 28,
+      "id": "3920823",
+      "videoUrl": "https://twivideo.net/api/video.php?id=3920823",
+      "postUrl": "https://twivideo.net/api/link.php?id=3920823",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2063091755323731968/img/3meib3BpIUMGaUOj.jpg",
+      "author": "",
+      "text": ""
+    },
+    {
+      "rank": 29,
+      "id": "3920490",
+      "videoUrl": "https://twivideo.net/api/video.php?id=3920490",
+      "postUrl": "https://twivideo.net/api/link.php?id=3920490",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2085703431873048576/img/3Fp3q1Kawqj5sZBs.jpg",
+      "author": "",
+      "text": ""
+    },
+    {
+      "rank": 30,
+      "id": "3922197",
+      "videoUrl": "https://twivideo.net/api/video.php?id=3922197",
+      "postUrl": "https://twivideo.net/api/link.php?id=3922197",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2086004288367874048/img/SoYGl2BtwJ_hIT2_.jpg",
+      "author": "",
+      "text": ""
+    }
+  ]
+}
